@@ -1,0 +1,11 @@
+{
+ "text": "I'll just ask it to say hello,",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 2.795,
+ "file": "e3b6a8c115c1b3b512c230c183a2a6e6.mp3",
+ "clip": "ADKJS-rn-01-Quickstart",
+ "at": "action#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

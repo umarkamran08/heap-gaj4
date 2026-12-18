@@ -1,0 +1,38 @@
+node_modules/
+.next/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+logs/
+ci-logs/
+*.log
+autorecorder/videos/
+autorecorder/test-results/
+*.webm
+*.mp4
+*.db
+*.db-*
+tmp/
+# recorder / pipeline run output
+runs/
+# narration: temp audio cache (CI) and fit reports; committed audio lives in narration/audio/
+narrate-audio/
+narration/**/*.fit.json
+# never commit keys or the private voice sample (VOICE.md section 2)
+*.env
+*.env.txt
+reference-*.wav
+ref16k.wav
+sample-full.wav
+
+# generated after install by autorecorder/scripts/write-versions.mjs
+frontend/VERSIONS.md
+
+# probe output
+out/
+# local scratch output of the plan check (evidence_check.mjs / versions.mjs); files already tracked stay tracked
+plan-out/

@@ -1,0 +1,102 @@
+{
+ "root": "react-native/google-adk-js",
+ "savedAt": "2026-12-18",
+ "pages": {
+  "/react-native/google-adk-js/telemetry": [],
+  "/react-native/google-adk-js/generative-ui": [
+   "/react-native/google-adk-js/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk-js/generative-ui/state-rendering",
+   "/react-native/google-adk-js/generative-ui/tool-based",
+   "/react-native/google-adk-js/generative-ui/tool-rendering",
+   "/react-native/google-adk-js/human-in-the-loop"
+  ],
+  "/react-native/google-adk-js/frontend-tools": [
+   "/react-native/google-adk-js/generative-ui/tool-based",
+   "/react-native/google-adk-js/generative-ui/tool-rendering",
+   "/react-native/google-adk-js/human-in-the-loop",
+   "/react-native/google-adk-js/quickstart"
+  ],
+  "/react-native/google-adk-js/build-with-agents": [],
+  "/react-native/google-adk-js/multi-agent/subagents": [
+   "/react-native/google-adk-js/shared-state",
+   "/react-native/google-adk-js/shared-state/streaming"
+  ],
+  "/react-native/google-adk-js": [
+   "/react-native/google-adk-js/backend/copilot-runtime",
+   "/react-native/google-adk-js/build-with-agents",
+   "/react-native/google-adk-js/cli"
+  ],
+  "/react-native/google-adk-js/multimodal-attachments": [],
+  "/react-native/google-adk-js/custom-look-and-feel/markdown": [
+   "/react-native/google-adk-js/generative-ui/tool-rendering",
+   "/react-native/google-adk-js/quickstart"
+  ],
+  "/react-native/google-adk-js/community-frameworks": [],
+  "/react-native/google-adk-js/generative-ui/tool-based": [
+   "/react-native/google-adk-js/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk-js/generative-ui/tool-rendering",
+   "/react-native/google-adk-js/human-in-the-loop"
+  ],
+  "/react-native/google-adk-js/prebuilt-components": [
+   "/react-native/google-adk-js/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk-js/human-in-the-loop/useInterrupt",
+   "/react-native/google-adk-js/multimodal-attachments",
+   "/react-native/google-adk-js/quickstart"
+  ],
+  "/react-native/google-adk-js/custom-look-and-feel/headless-ui": [
+   "/react-native/google-adk-js/custom-look-and-feel/markdown",
+   "/react-native/google-adk-js/generative-ui/tool-rendering",
+   "/react-native/google-adk-js/human-in-the-loop/headless",
+   "/react-native/google-adk-js/prebuilt-components",
+   "/react-native/google-adk-js/programmatic-control",
+   "/react-native/google-adk-js/quickstart"
+  ],
+  "/react-native/google-adk-js/generative-ui/tool-rendering": [
+   "/react-native/google-adk-js/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk-js/frontend-tools"
+  ],
+  "/react-native/google-adk-js/generative-ui/state-rendering": [
+   "/react-native/google-adk-js/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk-js/shared-state",
+   "/react-native/google-adk-js/shared-state/streaming"
+  ],
+  "/react-native/google-adk-js/shared-state/agent-readonly": [
+   "/react-native/google-adk-js/shared-state",
+   "/react-native/google-adk-js/shared-state/streaming"
+  ],
+  "/react-native/google-adk-js/shared-state": [
+   "/react-native/google-adk-js/programmatic-control",
+   "/react-native/google-adk-js/shared-state/agent-readonly",
+   "/react-native/google-adk-js/shared-state/rendering-in-app",
+   "/react-native/google-adk-js/shared-state/streaming"
+  ],
+  "/react-native/google-adk-js/shared-state/streaming": [
+   "/react-native/google-adk-js/shared-state"
+  ],
+  "/react-native/google-adk-js/shared-state/rendering-in-app": [
+   "/react-native/google-adk-js/shared-state",
+   "/react-native/google-adk-js/shared-state/agent-readonly",
+   "/react-native/google-adk-js/shared-state/streaming"
+  ],
+  "/react-native/google-adk-js/human-in-the-loop/headless": [
+   "/react-native/google-adk-js/human-in-the-loop",
+   "/react-native/google-adk-js/human-in-the-loop/useInterrupt",
+   "/react-native/google-adk-js/programmatic-control"
+  ],
+  "/react-native/google-adk-js/human-in-the-loop": [
+   "/react-native/google-adk-js/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk-js/human-in-the-loop/headless",
+   "/react-native/google-adk-js/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/google-adk-js/human-in-the-loop/governed-actions": [
+   "/react-native/google-adk-js/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk-js/frontend-tools",
+   "/react-native/google-adk-js/human-in-the-loop",
+   "/react-native/google-adk-js/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/google-adk-js/human-in-the-loop/useInterrupt": [
+   "/react-native/google-adk-js/human-in-the-loop",
+   "/react-native/google-adk-js/human-in-the-loop/headless"
+  ]
+ }
+}

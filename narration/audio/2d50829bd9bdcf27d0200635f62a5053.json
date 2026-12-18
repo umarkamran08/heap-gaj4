@@ -1,0 +1,11 @@
+{
+ "text": "So it does answer, but that's CopilotKit's built-in agent, not an ADK JS agent. The quickstart never sets up ADK JS at all.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.206,
+ "file": "2d50829bd9bdcf27d0200635f62a5053.mp3",
+ "clip": "ADKJS-rn-01-Quickstart",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

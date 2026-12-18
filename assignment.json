@@ -1,0 +1,487 @@
+{
+ "framework": "Google ADK JS",
+ "quickstartBlocked": "quickstart only registers a built-in OpenAI agent (BuiltInAgent); no ADK JS agent or setup is given, so every guide page is blocked and not tested",
+ "ui": "react-native",
+ "repo": "GoogleADKJS-ReactNative",
+ "docBase": "https://docs.copilotkit.ai/react-native/google-adk-js/",
+ "versions": {
+  "@copilotkit/react-native": "1.93.0",
+  "@copilotkit/runtime": "1.93.0",
+  "react-native": "0.89.1",
+  "react": "19.3.0",
+  "zod": "3.25.76",
+  "react-native-get-random-values": "2.1.0"
+ },
+ "report": {
+  "style": "status",
+  "h1": "Google ADK JS",
+  "title": "Google ADK JS (React Native) status",
+  "quickstartHeading": "Quickstart",
+  "quickstartHeader": [
+   "Frontend",
+   "Quickstart"
+  ],
+  "clipsToUpload": true,
+  "columns": [
+   "Page/Section",
+   "Results"
+  ],
+  "resultColumn": 1,
+  "guidesHeading": "Guides (React Native)"
+ },
+ "sections": [
+  {
+   "label": "Basics",
+   "cells": [
+    "Section"
+   ]
+  },
+  {
+   "label": "Chat",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Custom Look and Feel",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Generative UI",
+   "cells": [
+    "Section"
+   ]
+  },
+  {
+   "label": "Controlled",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Shared state",
+   "cells": [
+    "Section"
+   ]
+  },
+  {
+   "label": "Human-in-the-loop",
+   "cells": [
+    "Section"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "React Native",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    1,
+    2
+   ],
+   "notes": [
+    "Issue: the quickstart only sets up CopilotKit's built-in agent; there is no ADK JS agent anywhere in it, so the chat runs, but not on ADK JS.",
+    "Note: with today's init (React Native 0.89.1) the first bundle fails until `@babel/plugin-transform-export-namespace-from` is added to `babel.config.js`; the error names the plugin."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "ADKJS-rn-01-Quickstart",
+     "loom": null,
+     "narration": "narration/scripts/ADKJS-rn-01-Quickstart.json"
+    }
+   ],
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "default: new BuiltInAgent({",
+      "select": "default: new BuiltInAgent({",
+      "caption": "Only the built-in agent; no ADK JS agent anywhere"
+     }
+    ],
+    "note": [
+     "this is the adk js react native quickstart, should end with a chat running on an adk js agent",
+     "but server.ts only registers the built in agent, openai gpt 6 luna",
+     "chat runs on that built in agent, its not adk js at all",
+     "no @google/adk install, no adk agent, nothing hooks one into the runtime",
+     "same in every tab, android ios npm pnpm yarn"
+    ]
+   },
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "markdown",
+   "label": "Markdown Rendering",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/markdown",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "multimodal-attachments",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "generative-ui",
+   "label": "Overview",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": false,
+   "docPath": "generative-ui",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "state-rendering",
+   "label": "State Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/state-rendering",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "shared-state-rendering",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "state-streaming",
+   "label": "State Streaming",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/streaming",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "hitl",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "hitl-headless",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": null,
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "notTested": true,
+   "status": "–",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-18"
+  }
+ ]
+}
