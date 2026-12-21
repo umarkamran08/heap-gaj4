@@ -600,7 +600,7 @@ export class RecordingEngine {
    * identical launch flags, viewport and colour scheme — a terminal clip that
    * differed in any of those would cut against the rest of the suite.
    */
-  private async openStage(warmUrl?: string, docStorage?: Record<string, string>, fakeMicWav?: string, lookB?: { demoOrigin: string }): Promise<{
+  private async openStage(warmUrl?: string, docStorage?: Record<string, string>, fakeMicWav?: string, lookB?: { demoOrigin: string; docOnly?: boolean }): Promise<{
     browser: Browser;
     context: BrowserContext;
     page: Page;
@@ -2160,7 +2160,7 @@ export class RecordingEngine {
       }
     }
 
-    const { browser, context, page } = await this.openStage(config.docUrl, config.docStorage, config.fakeMicWav, isLookB() ? { demoOrigin: config.demoUrl } : undefined);
+    const { browser, context, page } = await this.openStage(config.docUrl, config.docStorage, config.fakeMicWav, isLookB() ? { demoOrigin: config.demoUrl, docOnly: shaped || !!config.docOnly } : undefined);
     setTimelinePage(
       config.id,
       config.docUrl,

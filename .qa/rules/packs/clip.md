@@ -115,6 +115,7 @@ The order stays doc → IDE → demo → Notepad. The voice still leads: `voiceG
 - `demoFocus: '<selector>'` on the page names the part of the demo the hand points at under the `demo` and `result` lines. `docsAfterDemo: true` (off by default, the owner prefers the normal order) moves the evidence items marked `"after": "demo"` and the covered pages to after `result`.
 - **Human pace in the docs (owner 2026-12-11):** the hand looks for each page and text (a sidebar entry or two, the title, reading-sized scroll steps, a rest near the text), ~4-6 s from page to highlight, less when the text is on screen. Never a quick scroll over everything. The line starts as the looking starts. Numbers: `core/doc-pace.ts`.
 - The doc and demo sit in a browser window frame; the taskbar differs.
+- Tabs in the frame: the docs page, the app on localhost and one New Tab. A doc-only clip (`shape: 'doc'`, `docOnly`) has no localhost tab.
 - The VS Code terminal panel stays closed; `ideTerminal: true` on the page opens it, only when the problem shows in the terminal.
 - The editor matches the owner's VS Code: Dark 2026 colours (`core/assets/vscode-dark-2026.json`), Consolas (Cascadia where it is not installed), 125% sizes, selection `#245c74` with only the cursor-end line number bright. The versions tab is the frontend `package.json`. Consolas is on Windows only, so final look-B takes are filmed on Windows runners (`qa-kit/ci/README.md`, *Windows filming*).
 

@@ -1,0 +1,11 @@
+{
+ "text": "And that's the code, it's CopilotKit's own agent. There's no ADK JS agent anywhere on this page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.419,
+ "file": "cfdfac11834e649ae2e7932fe58ce712.mp3",
+ "clip": "ADKJS-rn-01-Quickstart",
+ "at": "evidence#3",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
