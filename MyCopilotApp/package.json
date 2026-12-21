@@ -11,8 +11,8 @@
     "test": "jest"
   },
   "dependencies": {
-    "@copilotkit/react-native": "^1.93.0",
-    "@copilotkit/runtime": "^1.93.0",
+    "@copilotkit/react-native": "1.93.1",
+    "@copilotkit/runtime": "1.93.1",
     "@react-native/new-app-screen": "0.89.1",
     "react": "19.3.0",
     "react-native": "0.89.1",

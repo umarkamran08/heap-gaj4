@@ -2,7 +2,7 @@
 
 Open doc defects on the React Native section of the Google ADK JS docs (Android emulator; iOS not testable on Windows). Only the quickstart is tested (owner 2026-12-18): it gives no ADK JS setup, so the guide pages are blocked and not tested.
 
-Stack: @copilotkit/react-native 1.93.0, @copilotkit/runtime 1.93.0 (npm latest, 2026-12-18), react-native 0.89.1 (fresh `@react-native-community/cli@latest init`), react 19.3.0, zod 3.25.76, react-native-get-random-values 2.1.0, tsx, typescript · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-adk-js, snapshot 2026-12-18
+Stack: @copilotkit/react-native 1.93.1, @copilotkit/runtime 1.93.1 (npm latest, CI 2026-12-21), react-native 0.89.1 (fresh `@react-native-community/cli@latest init`), react 19.3.0, zod 3.25.76, react-native-get-random-values 2.1.0, tsx, typescript · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-adk-js, snapshot 2026-12-18
 
 ### [React Native (Quickstart)](https://docs.copilotkit.ai/react-native/google-adk-js)
 
