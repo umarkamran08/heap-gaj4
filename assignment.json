@@ -104,9 +104,19 @@
     "level": 2,
     "evidence": [
      {
+      "text": "npm install @copilotkit/react-native @copilotkit/runtime \"zod@^3.25\"",
+      "select": "npm install @copilotkit/react-native @copilotkit/runtime \"zod@^3.25\"",
+      "caption": "Only CopilotKit packages, nothing for ADK JS"
+     },
+     {
+      "text": "registers a default built-in agent",
+      "select": "registers a default built-in agent",
+      "caption": "Where the ADK JS agent should be connected"
+     },
+     {
       "text": "default: new BuiltInAgent({",
       "select": "default: new BuiltInAgent({",
-      "caption": "Only the built-in agent; no ADK JS agent anywhere"
+      "caption": "CopilotKit's own agent; no ADK JS agent anywhere"
      }
     ],
     "note": [

@@ -18,7 +18,7 @@ export const SKIP_RECORDING: Record<string, string> = {};
 
 export const PAGES = definePages([
   {
-    id: 'quickstart', look: 'b',
+    id: 'quickstart', look: 'b', shape: 'doc', // doc-only (owner 2026-12-21): the page has no ADK JS agent to run
     name: "Quickstart (React Native)",
     videoName: 'Quickstart',
     docPath: '',

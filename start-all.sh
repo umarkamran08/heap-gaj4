@@ -20,7 +20,7 @@ if [ -z "$NO_EMU" ] && ! "$ADB" devices | grep -q "emulator-"; then
 fi
 
 # Doc: `export OPENAI_API_KEY=sk-...` then `npx tsx server.ts`; the key comes from runtime.env (gitignored).
-(cd MyCopilotApp && set -a && . ../runtime.env && set +a && PORT=8381 $PTYRUN ../logs/runtime-8381.log --name "npx tsx server.ts" -- npx tsx server.ts) &
+(cd MyCopilotApp && set -a && . ../runtime.env && set +a && $PTYRUN ../logs/runtime-8381.log --name "npx tsx server.ts" -- PORT=8381 npx tsx server.ts) &
 (cd MyCopilotApp && $PTYRUN ../logs/metro-8380.log --name "npx react-native start --port 8380" -- npx react-native start --port 8380) &
 
 if [ -z "$NO_EMU" ]; then

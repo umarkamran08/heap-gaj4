@@ -6,39 +6,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the React Native quickstart for Google ADK JS, and I'm reporting an issue on it."
+   "text": "I'm on the React Native quickstart for Google ADK JS, and I'm reporting an issue."
   },
   {
-   "at": "ide",
-   "text": "Here's my project, I followed the page step by step, so the runtime and the app are straight from the doc,"
+   "at": "evidence",
+   "text": "So this should get me a chat running on an ADK JS agent. But the install step only has CopilotKit packages, uh, nothing for ADK."
   },
   {
-   "at": "versions",
-   "text": "and these are the versions it installed today."
+   "at": "evidence#2",
+   "text": "Then here, where the ADK JS agent should be connected, it says it registers a built-in agent."
   },
   {
-   "at": "demo",
-   "text": "Alright, let's run it."
-  },
-  {
-   "at": "action",
-   "text": "So here's the app on the emulator, with the chat screen from the quickstart."
-  },
-  {
-   "at": "action#2",
-   "text": "I'll just ask it to say hello,"
-  },
-  {
-   "at": "sent",
-   "text": "umm, give it a sec."
-  },
-  {
-   "at": "result",
-   "text": "So it does answer, but that's CopilotKit's built-in agent, not an ADK JS agent. The quickstart never sets up ADK JS at all."
+   "at": "evidence#3",
+   "text": "And that's the code, it's CopilotKit's own agent. So the chat does reply, it's just never talking to ADK JS."
   },
   {
    "at": "+",
-   "text": "So please add the ADK JS setup to this page. Thanks."
+   "text": "Please add the ADK JS agent and how to connect it here. Thank you."
   }
  ]
 }

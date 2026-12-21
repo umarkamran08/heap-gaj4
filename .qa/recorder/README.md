@@ -70,6 +70,24 @@ it shows the viewer the real terminal error. Keep it; reviewers must not flag it
 grep or the servers is not an overlay). The browser console is not terminal output and is not
 printed there.
 
+**A server's own terminal** (`core/server-terminal.ts`, preferred whenever its `<log>.pty` exists):
+`start-all.sh` runs each server as `node .qa/tools/ptyrun.cjs <log> [--name …] -- [KEY=VALUE …] <command>`.
+ptyrun opens a real PowerShell in a PTY (pwsh, else Windows PowerShell), waits for the prompt, types the
+command and keeps the raw stream from that prompt on in `<log>.pty` (`<log>` stays plain text with the server's
+output only; `<log>.pty.json` has `mode`: `shell`, `pty` or `pipe`). Leading `KEY=VALUE` words are typed as
+`$env:KEY=VALUE; …`, so **never put a secret there** (keys come from the env or an env file). No shell, no
+prompt in 20 s, `QA_PTY_SHELL=0` or a helper log (the key pool): the command runs in the PTY directly.
+The window opens on the prompt and command, then wheel-scrolls to the error (more than ~150 lines down: it
+opens at the end and scrolls up). Nothing in the stream is edited.
+
+**CLI and dev-server casts** (`core/cli/session.ts`): on Windows the PTY inherits the cursor below the typed
+prompt line (`conptyInheritCursor`), so ConPTY doesn't clear it away; a clear the program prints still works.
+
+**Before the demo** (`showRunningServers()` in `core/engine.ts`): quickstart and finding pages show the same
+streams for about 5 s after the IDE, one tab per server (`serversForPage()`: the frontend on `demoUrl`, plus the
+runtime and agent server only when the page's IDE files name their port or there is one of the kind). Mark:
+`terminal` with detail `servers: …`, no voice line. `terminalBeat` on the page forces it on or off.
+
 Where it comes from:
 
 - `core/engine.ts`, end of the page take: when `recordError` is set, `mark('failure', …)` then
@@ -138,7 +156,7 @@ switch; it never throws (not found → warn, skip) and is a no-op for pages with
 Where the engine gets the list (first match wins):
 1. `findingEvidence?: { text, caption?, clickTab? }[]` on the page definition (`config/pages.config.ts`).
 2. `registerDocEvidence(FINDING_EVIDENCE, { skip: KNOWN_ISSUE })` from `core/doc-evidence`, called
-   once at module load of the repo's actions file (level-2 pages in `skip` get no highlight).
+   once at module load of the repo's actions file (level-2 pages in `skip` get no highlight unless their page config passes `findingEvidence`, AUTORECORDER §2).
 
 Repos that switch over must stop calling `showDocEvidence` after the demo (keep only the Notepad
 part of `showFinding`), or the text is highlighted twice. IDE tabs: `addedText` on an

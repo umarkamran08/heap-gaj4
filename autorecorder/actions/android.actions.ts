@@ -21,6 +21,7 @@ import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
 import { humanizeNote } from '../core/overlays/note-style';
+import { typedPrompt } from '../core/prompt-style';
 import {
   appAlive, byLabel, center, dump, inputText, isRedbox, logcat, openDeepLink, sh, tapXY, texts, withDeviceLock,
   type UiNode,
@@ -285,7 +286,7 @@ function promptFor(root: string, config: PageRecordConfig): PromptCfg {
   let all: Record<string, PromptCfg> = {};
   try { if (existsSync(file)) all = JSON.parse(readFileSync(file, 'utf8')); } catch {}
   const p = all[config.id] ?? {};
-  return { ...p, prompt: p.prompt ?? config.prompt, tap: p.tap ?? SEND_LABEL[config.id] ?? '↑' };
+  return { ...p, prompt: p.prompt ? typedPrompt(p.prompt, config) : config.prompt, tap: p.tap ?? SEND_LABEL[config.id] ?? '↑' };
 }
 
 /** Device pixel -> viewport point on the mirrored screen (<img id="screen">, object-fit: contain). */

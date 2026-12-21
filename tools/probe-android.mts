@@ -10,6 +10,7 @@
 import { execFileSync, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
+import { typedPrompt } from "../autorecorder/core/prompt-style";
 
 const argv = process.argv.slice(2);
 const opt = (k: string, d?: string) => { const i = argv.indexOf(`--${k}`); return i >= 0 ? argv[i + 1] : d; };
@@ -65,7 +66,8 @@ async function probe(id: string) {
   await sleep(6000);
 
   const cfg = prompts[id] || {};
-  const prompt = opt("prompt", cfg.prompt);
+  const typed = opt("prompt", cfg.prompt);
+  const prompt = typed && typedPrompt(typed); // as in a clip
   const tapLabel = opt("tap", cfg.tap ?? "Send");
   let before = dump();
   // first open of a page builds its bundle and renders slowly: wait up to 45 s for the input
